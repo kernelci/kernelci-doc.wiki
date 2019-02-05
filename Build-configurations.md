@@ -1,4 +1,4 @@
-_Work in progress see https://github.com/kernelci/kernelci-core-staging/pull/75 _
+_Work in progress - see https://github.com/kernelci/kernelci-core-staging/pull/75_
 
 All the top-level build configurations are contained in a YAML file: `build-configs.yaml`.
 
