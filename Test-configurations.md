@@ -1,4 +1,4 @@
-All the test plan configuration is contained in a YAML file: [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml).  It can be parsed and turned into Python objects using [`lib.test_configs`](https://github.com/kernelci/kernelci-core/blob/master/lib/test_configs.py).  The primary use-case for this data is to generate and submit LAVA job definitions as done by [`lava-v2-jobs-from-api.py`](https://github.com/kernelci/kernelci-core/blob/master/lava-v2-jobs-from-api.py).
+All the top-level test configurations are contained in a YAML file: [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml).  It can be parsed and turned into Python objects using [`lib.test_configs`](https://github.com/kernelci/kernelci-core/blob/master/lib/test_configs.py).  The primary use-case for this data is to generate and submit LAVA job definitions as done by [`lava-v2-jobs-from-api.py`](https://github.com/kernelci/kernelci-core/blob/master/lava-v2-jobs-from-api.py).
 
 There are several sections in this file to describe the main following things:
 
