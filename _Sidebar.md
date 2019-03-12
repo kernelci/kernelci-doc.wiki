@@ -6,6 +6,7 @@
 * [rootfs images](Images)
 * [KernelCI Test Plans](KernelCI-Test-Plans)
 * [Bisection](Bisection)
+* [Build configurations](Build-configurations)
 * [Test configurations](Test-configurations)
 * [Repository list](Repository-list)
 * [Mongo Database Schema (backend)](Mongo-Database-Schema)
