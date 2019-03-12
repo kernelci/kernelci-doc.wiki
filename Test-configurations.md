@@ -9,7 +9,9 @@ There are several sections in this file to describe the main following things:
 * test plans
 * test configurations
 
-In addition to those, there are some filters (whitelists, blacklists) to fine tune which tests get run.  For example, some boards are not supported in old stable kernel branches so they'll typically blacklist those to only run tests on newer kernels.
+The test configurations are the main entries as they define what actually has to be run.  They refer to entries in other sections of the file in order to provide some full combinations, for example to define that an `igt` test plan using a `debian` file system should be run on a `odroid-xu3` device.
+
+In addition to those sections, there are some filters (whitelists, blacklists) to fine tune which tests get run.  For example, some boards are not supported in old stable kernel branches so they'll typically blacklist those to only run tests on newer kernels.
 
 ## How to add a device type
 
