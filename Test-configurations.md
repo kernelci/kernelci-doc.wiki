@@ -4,10 +4,10 @@ All the top-level test configurations are contained in a YAML file: [`test-confi
 
 There are several sections in this file to describe the main following things:
 
-* file systems
-* device types
-* test plans
-* test configurations
+* **file systems** are user-space archives with more or less test utilities installed
+* **device types** are a category of test platforms
+* **test plans** are a series of tests to be run in one job
+* **test configurations** are combinations of all of the above
 
 The test configurations are the main entries as they define what actually has to be run.  They refer to entries in other sections of the file in order to provide some full combinations, for example to define that an `igt` test plan using a `debian` file system should be run on a `odroid-xu3` device.
 
