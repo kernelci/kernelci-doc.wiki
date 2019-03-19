@@ -2,7 +2,7 @@
 
 [kernelci.org](https://kernelci.org) is a community based, open source distributed test automation system focused on upstream Linux kernel development. KernelCI.org builds many kernel trees automatically, boots them on a wide array of devices and runs test plans for a few subsystems. The results are reported via mailing lists and the web site.
 
-KernelCI.org is currently building most all ARM, ARM64, X86 and MIPS kernel configurations.
+kernelci.org is currently building most all ARM, ARM64, X86 and MIPS kernel configurations.
 
 ### KernelCI vs kernelci.org
 This wiki refers to **KernelCI** when talking about the project and the software whereas **kernelci.org** is the public service which uses the software to test upstream kernel branches.
