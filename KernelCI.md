@@ -4,12 +4,12 @@
 
 KernelCI.org is currently building most all ARM, ARM64, X86 and MIPS kernel configurations.
 
-### KernelCI vs KernelCI.org
-This wiki refers to **KernelCI** when talking about the project and the software. **KernelCI.org** refers to the public service.
+### KernelCI vs kernelci.org
+This wiki refers to **KernelCI** when talking about the project and the software. **kernelci.org** refers to the public service.
 
 ### Hardware
 
-KernelCI.org uses dedicated build servers donated by several companies and community members.
+kernelci.org uses dedicated build servers donated by several companies and community members.
 
 The hardware for the boot tests is distributed in several labs:
  * [BayLibre](http://lava.baylibre.com:10080/)
