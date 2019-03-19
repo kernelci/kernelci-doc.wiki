@@ -5,7 +5,7 @@
 KernelCI.org is currently building most all ARM, ARM64, X86 and MIPS kernel configurations.
 
 ### KernelCI vs kernelci.org
-This wiki refers to **KernelCI** when talking about the project and the software. **kernelci.org** refers to the public service.
+This wiki refers to **KernelCI** when talking about the project and the software whereas **kernelci.org** is the public service which uses the software to test upstream kernel branches.
 
 ### Hardware
 
