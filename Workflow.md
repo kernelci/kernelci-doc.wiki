@@ -1,47 +1,14 @@
-Changes in `kernelci-core` are first made in `kernelci-core-staging` and tested on staging.kernelci.org.  Then a PR is made to merge these changes with the production repository `kernelci-core` which is used directly by Jenkins.
-
-## To create a staging -> prod PR
-
-First, create a fork of `kernelci-core`.  Then clone it and add the `staging` and `prod` remotes:
-
-``` plain
-git clone git@github.com:<user-name>/kernelci-core.git
-cd kernelci-core
-git remote add staging git@github.com:kernelci/kernelci-core-staging.git
-git remote update staging
-git checkout staging/master -b staging-master
-git remote add prod git@github.com:kernelci/kernelci-core.git
-git remote update prod
-```
-
-Then create a new staging tag (replacing YYYYMMDD with the actual date), start a PR branch from it and rebase all the changes since the previous tag onto prod:
-
-``` plain
-git checkout staging-master
-git pull --ff-only
-git tag -a staging-YYYYMMDD -m staging-YYYYMMDD
-git push staging staging-YYYYMMDD
-git checkout -b pr/staging-YYYYMMDD
-git remote update prod
-git rebase -i staging-<old-tag> --onto=prod/master
-```
-At this point it's worth comparing the staging branch for the PR with the staging-master branch to check all the changes are in the PR:
-
-``` plain
-git diff staging-master staging-YYYYMMDD
-```
-
-If it all looks OK then push it to your forked repo:
-
-``` plain
-git push origin HEAD:staging-YYYYMMDD
-```
-
-Then visit your `kernelci-core` fork and create a PR as usual from there.  Add a description with a summary of the changes in the PR.
+The `master` branch in [`kernelci-core`](https://github.com/kernelci/kernelci-core) is used as a development branch.  The code used in production can be found on the `kernelci.org` branch, which gets updated manually typically once a week.  This procedure is described below.
 
 ## To update production
 
 Updating the code used in production can be disruptive, especially as kernelci-backend, kernelci-frontend and kernelci-core may need to be kept in sync and updated all together.  The Jenkins jobs configuration may also need to be adjusted to match kernelci-core changes (list of parameters, overall jobs configuration).  Several things need to be done in order to maximise the continuity of the kernelci.org service, as explained below.  These things should gradually become either automated or simplified to reduce the amount of manual work and chances of missing a step.
+
+### Create release tags
+
+This is a simple step to keep track of which versions get put into production.  So create a `kernelci-yyyyddmm` tag with the date on the `master` branch in the `kernelci-core` project.  Similarly, create a new version tag if needed in `kernelci-backend` and `kernelci-frontend` (see previous version updates in the history).
+
+Send an email to the [kernelci.org mailing list](https://groups.io/g/kernelci/) with a summary of all the changes going into production.  This first step should be done at least a day ahead of time in order give a chance to anyone to comment on it before rolling things out into production.
 
 ### Pause the kernel tree monitor job to flush Jenkins jobs
 
@@ -49,11 +16,11 @@ The `kernel-tree-monitor` job periodically looks for new changes in all the kern
 
 Ideally, all the LAVA jobs should also complete in case updating the kernelci-backend may cause some callbacks to fail.  The email reports should also ideally all be sent before updating the kernelci-backend code, although scheduled reports will remain in the queue even if the code is updated.  In practice, if the kernelci-backend code doesn't need to be updated or if the API hasn't changed, given the short downtime caused by the update it is typically fine to not wait for these things to complete (and which may take several hours).
 
-### Merge the staging -> production PR
+### Update kernelci-core production branch
 
-As explained above, a PR should be created to synchronise the staging branch with the production one.  Once the Jenkins jobs are all done, it's time to merge it.
+Push the tagged revision from kernelci-core master branch to the `kernelci.org` branch used in production.  This branch should match exactly, so if for any reason the history was not linear then the `kernelci.org` branch needs to be force-pushed.
 
-Go through all the Jenkins jobs and update their configuration if necessary.  This should be explained in the PR release notes, but it depends on each case. (ToDo: keep Jenkins jobs definitions in Git to automate that)
+Go through all the Jenkins jobs and update their configuration if necessary (job params...).  This should be explained in the PR release notes, but it depends on each case. (ToDo: keep Jenkins jobs definitions in Git to automate that)
 
 ### Update kernelci-backend and kernelci-frontend
 
