@@ -12,7 +12,7 @@ This wiki refers to **KernelCI** when talking about the project and the software
 kernelci.org uses dedicated build servers donated by several companies and community members.
 
 The hardware for the boot tests is distributed in several labs:
- * [BayLibre](http://lava.baylibre.com:10080/)
+ * BayLibre _(not public)_
  * [Collabora](https://lava.collabora.co.uk/)
  * [LKFT](https://lkft.validation.linaro.org/)
  * [Pengutronix](https://hekla.openlab.pengutronix.de/) _(IPv6 only)_
