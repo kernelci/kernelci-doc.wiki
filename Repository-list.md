@@ -3,7 +3,6 @@ The KernelCI project has several GitHub repositories and some forks.
 ## The repositories used actively in KernelCI development are
 
 * [kernelci-core](https://github.com/kernelci/kernelci-core) contains all the scripts and Jenkins pipelines to build the kernels and rootfs images used by the lava tests and all the LAVA CI files used to generate the test plans.
-Never send a pull request to this repository directly, instead send your changes to the staging repository [kernelci-core-staging](https://github.com/kernelci/kernelci-core-staging)
 
 * [kernelci-backend](https://github.com/kernelci/kernelci-backend) contains the API code (http://api.kernelci.org), it can be installed using the ansible playbook distributed in the repository [kernelci-backend-config](https://github.com/kernelci/kernelci-backend-config)
 
@@ -25,12 +24,11 @@ Never send a pull request to this repository directly, instead send your changes
 
 ## Deprecated repositories
 
-* [kernelci-build](https://github.com/kernelci/kernelci-build) contains all the scripts to build the kernels in production KernelCI and the code for other Jenkins jobs needed to build the tarballs used by the lava tests. Never send a pull request to this repository directly, instead send your changes to the staging repository [kernelci-build-staging](https://github.com/kernelci/kernelci-build-staging)
+* [kernelci-build-staging](https://github.com/kernelci/kernelci-build-staging) replaced by [kernelci-build](https://github.com/kernelci/kernelci-build) 
 
-* [lava-ci](https://github.com/kernelci/lava-ci) contains all the LAVA CI files used in production KernelCI. Never send a pull request to this repository directly, instead send your changes to the staging repository [lava-ci-staging](https://github.com/kernelci/lava-ci-staging)
+* [lava-ci](https://github.com/kernelci/lava-ci) and [lava-ci-staging](https://github.com/kernelci/lava-ci-staging) replaced by [kernelci-core](https://github.com/kernelci/kernelci-core/)
 
 * [builder-config](https://github.com/kernelci/builder-config) replaced by [builder-config2](https://github.com/kernelci/builder-config2)
-
 
 ## Unknown
 * [kernelci-docker](https://github.com/kernelci/kernelci-docker) Docker containers configurations for KernelCI. Not updated, check instead: https://github.com/lucj/kernelci-docker/
