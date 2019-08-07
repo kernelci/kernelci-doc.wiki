@@ -124,7 +124,7 @@ To test everything works, follow these steps
 3. Set up lava-tool in your work machine:
 
 ```
-lava-tool auth-add https://USER@SERVER/RPC2/
+lava-tool auth-add http://USER@SERVER/RPC2/
 ```
 This will ask for the token previously generated in the web.
 
@@ -133,7 +133,7 @@ This will ask for the token previously generated in the web.
 5. Submit this job:
 
 ```
-lava-tool submit-job https://USER@lava/RPC2/ qemu-amd64-standard-stretch.yaml
+lava-tool submit-job http://USER@lava/RPC2/ qemu-amd64-standard-stretch.yaml
 ```
 
 6. You should be able to see this job from the web interface.
