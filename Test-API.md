@@ -1,7 +1,8 @@
 # Test results submission via test API
 
 This page describes how to utilise test API to submit test results.
-**This API should be used by non-LAVA labs only. In case you want to submit LAVA test results, you should utilise the `callback` API**
+
+**This API is meant to be used by non-LAVA labs only. In case you want to submit LAVA test results, you should utilise the `callback` API**
 
 Test API is the REST API available at /group/test or /test endpoint. This API is meant to be used by non-lava labs to submit the test results to KernelCI.
 At the moment it supports the POST method to push the results. Other HTTP methods are not supported.
