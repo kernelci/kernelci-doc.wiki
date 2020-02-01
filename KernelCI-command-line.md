@@ -30,7 +30,8 @@ Optionally, to generate additional config fragments (e.g. to then build `defconf
 
 3. Build the kernel with defconfig
 ```
-./kci_build build_kernel --defconfig=defconfig --arch=x86 --build-env=gcc-7 --kdir=linux
+./kci_build build_kernel \
+  --defconfig=defconfig --arch=x86 --build-env=gcc-8 --kdir=linux
 ```
 
 To see the compiler output, add `--verbose`.
@@ -38,10 +39,11 @@ The output can be found in `linux/build`.
 
 To build again without regenerating the kernel config file, just omit the `--defconfig` argument:
 ```
-./kci_build build_kernel --arch=x86 --build-env=gcc-7 --kdir=linux
+./kci_build build_kernel \
+  --arch=x86 --build-env=gcc-8 --kdir=linux
 ```
 
-Note: the build-env option is only used to populate the meta-data for the KernelCI database, it is not downloading a build environment.  A future improvement would be to enable using a Docker image as with Jenkins builds (`jenkins/build.jpl`).
+Note: the `build-env` option is only used to populate the meta-data for the KernelCI database, it is not downloading a build environment.  A future improvement would be to enable using a Docker image as with Jenkins builds (`jenkins/build.jpl`).
 
 4. Install the kernel binaries in a local directory
 ```
@@ -50,7 +52,7 @@ Note: the build-env option is only used to populate the meta-data for the Kernel
 
 See the output in `linux/_install_`.
 
-5. If you have a kernelci-backend instance running, you can send the kernel and also the meta-data with these commands:
+5. If you have a `kernelci-backend` instance running, you can send the kernel and also the meta-data with these commands:
 ```
 ./kci_build push_kernel --kdir=linux --api=https://localhost:12345 --token=1234-5678
 ./kci_build publish_kernel --kdir=linux --api=https://localhost:12345 --token=1234-5678
