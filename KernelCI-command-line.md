@@ -79,7 +79,8 @@ Generating a test definition can rely on some information that can only be provi
 To avoid repeating the same queries with the labs, the `kci_test get_lab_info` can be used to store it locally in a JSON file and then reuse it with other commands.  This is mostly useful when running automated jobs that will determine when to get the information again (say, once for each kernel revision being built, or once every hour...).  When submitting only a few jobs manually, the overhead may not be so much of a problem.
 
 Here's a sample command to get the data from a lab and store it in a JSON file:
-```./kci_test get_lab_info \
+```
+./kci_test get_lab_info \
   --lab=lab-name \
   --lab-json=lab-name.json \
   --user=kernelci-user-name \
