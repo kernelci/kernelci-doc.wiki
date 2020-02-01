@@ -2,9 +2,9 @@ This page describes how to reproduce all the KernelCI steps locally with command
 
 ## `kci_build`
 
-The `kci_build` tool is used to do all the KernelCI steps related to building kernels: getting the source, creating the config file, building the binaries, generating meta-data files and pushing the files to a storage server.
+The `kci_build` tool is used to do all the KernelCI steps related to building kernels: getting the source, creating the config file, building the binaries, generating meta-data files and pushing the files to a storage server.  The ['build-configs.yaml'](https://github.com/kernelci/kernelci-core/blob/master/build-configs.yaml) file contains the definitions of what should be built (branches) and how (compilers, architectures, kernel configurations).
 
-For example, to to build a kernel locally from [`linux-next`](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git):
+For example, to to build a kernel locally from [`linux-next`](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git) which is the `next` build configuration in `build-configs.yaml`:
 
 ### 1. Optional: set up a local mirror
 If you already have a linux check out:
@@ -66,9 +66,9 @@ Alternatively, to store the meta-data locally in a JSON file:
 
 ## `kci_test`
 
-The output of `kci_build` can be used with `kci_test` to generate and submit test definitions.  It will be using the meta-data JSON files produced by `kci_build` and will also need to communicate with the test labs where to run the tests.  Currently, only [LAVA](https://www.lavasoftware.org/) is fully supported but other types of lab can be added.
+The output of `kci_build` can be used with `kci_test` to generate and submit test definitions.  It will be using the meta-data JSON files produced by `kci_build` and will also need to communicate with the test labs where to run the tests.  Currently, only [LAVA](https://www.lavasoftware.org/) is fully supported but other types of lab can be added.  Test configurations can be found in [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml) with the list of test plans and which devices should run them.  Likewise, the lab configurations can be found in [`lab-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/lab-configs.yaml).
 
-Each lab is expected to have an API available using a URL and a user authentication token.
+Each lab is expected to have a remote API available with a URL and a user authentication token.
 
 For example, using the build output from the commands shown in the `kci_build` section, to generate and submit tests in a lab:
 
@@ -85,7 +85,25 @@ Here's a sample command to get the data from a lab and store it in a JSON file:
   --user=kernelci-user-name \
   --token=abcd-7890
 ```
-### 2. Generate the test definition
+### 2. Generate test definitions
+
+The `kci_test generate` command will generate test definitions for a given set of build meta-data and a given lab.
+
+To generate all the jobs that can be run:
+```
+./kci_test generate \
+  --bmeta-json=linux/_install_/bmeta.json \
+  --dtbs-json=linux/_install_/dtbs.json \
+  --lab-json=lab-name.json \
+  --storage=https://some-storage-place.com/ \
+  --lab=lab-name \
+  --user=kernelci-user-name \
+  --token=abcd-7890 \
+  --output=jobs \
+  --callback-id=kernelci-callback \
+  --callback-url=https://callback-recipient.com/handler/
+```
+To generate only one job:
 ```
 ./kci_test generate
   --bmeta-json=linux/_install_/bmeta.json \
@@ -98,6 +116,6 @@ Here's a sample command to get the data from a lab and store it in a JSON file:
   --lab-json=lab-name.json \
   --storage=https://some-storage-place.com/ \
   --callback-id=kernelci-callback-local \
-  --callback-url=https://callback-recipient.com/handler \
+  --callback-url=https://callback-recipient.com/handler/ \
   > job.yaml
 ```
