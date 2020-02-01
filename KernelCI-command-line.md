@@ -1,10 +1,10 @@
 This page describes how to reproduce all the KernelCI steps locally with command line tools.
 
-_Work in progress - only building kernels is currently supported_
+## `kci_build`
 
-## Kernel builds
+The `kci_build` tool is used to do all the KernelCI steps related to building kernels: getting the source, creating the config file, building the binaries, generating meta-data files and pushing the files to a storage server.
 
-Sample commands to build a kernel locally from linux-next:
+For example, here are the commands needed to build a kernel locally from [`linux-next`](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git):
 
 1. Optional: set up a local mirror
 If you already have a linux check out:
