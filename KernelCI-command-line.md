@@ -52,7 +52,9 @@ Note: the `build-env` option is only used to populate the meta-data for the Kern
 
 See the output in `linux/_install_`.
 
-### 5. If you have a `kernelci-backend` instance running, you can send the kernel and also the meta-data with these commands:
+### 5. Optional: publish the kernel build
+
+If you have a `kernelci-backend` instance running, you can send the kernel and also the meta-data with these commands:
 ```
 ./kci_build push_kernel \
   --kdir=linux --api=https://localhost:12345 --token=1234-5678
