@@ -88,9 +88,11 @@ Here's a sample command to get the data from a lab and store it in a JSON file:
 ```
 ### 2. Generate test definitions
 
-The `kci_test generate` command will generate test definitions for a given set of build meta-data and a given lab.
+The `kci_test generate` command will generate test definitions for a given set of build meta-data and a given lab.  It can either generate all the compatible test definitions based on the `test_config` entries in `test-configs.yaml`, or a subset of it, or a single arbitrary one specified on the command line.
 
-To generate all the jobs that can be run:
+The `--callback-id` and `--callback-url` options are only used to get a callback from the test lab to a service who can receive it.  It is not required to generate and run a job, if the results can be shared by other means or manually inspected.
+
+To generate the definitions of all the jobs that can be run in a lab:
 ```
 ./kci_test generate \
   --bmeta-json=linux/_install_/bmeta.json \
@@ -104,7 +106,17 @@ To generate all the jobs that can be run:
   --callback-id=kernelci-callback \
   --callback-url=https://callback-recipient.com/handler/
 ```
-To generate only one job:
+Extra options can be added to only generate a subset of those jobs, filtering by test plan, target or machine type:
+```
+--plan=baseline
+```
+```
+--target=odroid-xu3
+```
+```
+--mach=qemu
+```
+To generate only one job definition with an arbitrary combination of test plan and target, even if it is not listed in any `test_config` entry:
 ```
 ./kci_test generate
   --bmeta-json=linux/_install_/bmeta.json \
