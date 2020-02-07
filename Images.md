@@ -1,6 +1,6 @@
 # Images used by KernelCI
 
-There are 3 different types of rootfs images that can be used by the boot and test plans, they'are based on:
+There are 3 different types of rootfs images that can be used by the boot and test plans, they're based on:
 
 * **Buildroot** hosted at http://storage.kernelci.org/images/rootfs/buildroot/
 
