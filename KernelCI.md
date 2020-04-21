@@ -15,7 +15,7 @@ The hardware for the boot tests is distributed in several labs:
  * BayLibre _(not public)_
  * [Collabora](https://lava.collabora.co.uk/)
  * [LKFT](https://lkft.validation.linaro.org/)
- * [Pengutronix](https://hekla.openlab.pengutronix.de/) _(IPv6 only)_
+ * [Pengutronix](https://hekla.openlab.pengutronix.de/)
  * [Theobroma Systems](https://lava.theobroma-systems.com/)
  * [Matt Hart](http://lava.streamtester.net/)
  * Bootlin _(not public)_
