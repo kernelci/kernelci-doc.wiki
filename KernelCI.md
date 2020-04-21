@@ -1,4 +1,4 @@
-## What's kernelci.org?
+## What is kernelci.org?
 
 [kernelci.org](https://kernelci.org) is a community based, open source distributed test automation system focused on upstream Linux kernel development. KernelCI.org builds many kernel trees automatically, boots them on a wide array of devices and runs test plans for a few subsystems. The results are reported via mailing lists and the web site.
 
@@ -18,7 +18,6 @@ The hardware for the boot tests is distributed in several labs:
  * [Pengutronix](https://hekla.openlab.pengutronix.de/) _(IPv6 only)_
  * [Theobroma Systems](https://lava.theobroma-systems.com/)
  * [Matt Hart](http://lava.streamtester.net/)
- * [Dan Rue](https://lava.therub.org/)
  * Bootlin _(not public)_
 
 ## Links
@@ -30,9 +29,9 @@ The hardware for the boot tests is distributed in several labs:
 
 For the _staging_ infrastructure:
 * [KernelCI Staging Dashboard - frontend](https://staging.kernelci.org)
-* [KernelCI Staging Dashboard API - backend](https://staging-api.kernelci.org)
-* [KernelCI Staging Storage](http://staging-storage.kernelci.org)
-* [KernelCI Staging Jenkins](https://staging-ci.kernelci.org)
+* [KernelCI Staging Dashboard API - backend](https://api.staging.kernelci.org)
+* [KernelCI Staging Storage](http://storage.staging.kernelci.org)
+* [KernelCI Staging Jenkins](https://bot.staging.kernelci.org)
 
 ## Contact 
 
