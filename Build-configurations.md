@@ -18,7 +18,7 @@ Each tree is defined in the `trees` section.  So to add a new tree, that is to s
 
 ```yaml
   renesas:
-    url: "https://git.kernel.org/pub/scm/linux/kernel/git/geert/renesas-devel.git/"
+    url: "https://git.kernel.org/pub/scm/linux/kernel/git/geert/renesas-devel.git"
 ```
 
 Then to start monitoring and building branches from that tree, a build config needs to be added for each branch.  For example, in this tree we're monitoring 2 branches:
