@@ -1,4 +1,4 @@
-KernelCI job configuration is defined in YAML files for builds and tests.  This page covers the tests, see also the related page about [builds](https://github.com/kernelci/kernelci-doc/wiki/Test-configurations).
+KernelCI job configuration is defined in YAML files for builds and tests.  This page covers the tests, see also the related page about [builds](https://github.com/kernelci/kernelci-doc/wiki/Build-configurations).
 
 All the top-level test configurations are contained in a YAML file: [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml).  This defines everything that can be run on test platforms.  It can be parsed and turned into Python objects using [`lib.test_configs`](https://github.com/kernelci/kernelci-core/blob/master/lib/test_configs.py).  The primary use-case for this data is to generate and submit LAVA job definitions as done by [`lava-v2-jobs-from-api.py`](https://github.com/kernelci/kernelci-core/blob/master/lava-v2-jobs-from-api.py).
 
