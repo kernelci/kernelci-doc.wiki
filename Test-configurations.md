@@ -1,6 +1,6 @@
 KernelCI job configuration is defined in YAML files for builds and tests.  This page covers the tests, see also the related page about [builds](https://github.com/kernelci/kernelci-doc/wiki/Build-configurations).
 
-All the top-level test configurations are contained in a YAML file: [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml).  This defines everything that can be run on test platforms.  It can be parsed and turned into Python objects using [`lib.test_configs`](https://github.com/kernelci/kernelci-core/blob/master/lib/test_configs.py).  The primary use-case for this data is to generate and submit LAVA job definitions as done by [`lava-v2-jobs-from-api.py`](https://github.com/kernelci/kernelci-core/blob/master/lava-v2-jobs-from-api.py).
+All the top-level test configurations are contained in a YAML file: [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/main/config/core/test-configs.yaml).  This defines everything that can be run on test platforms. It can be parsed and turned into Python objects using [`kernelci/config`](https://github.com/kernelci/kernelci-core/blob/main/kernelci/config).  The primary use-case for this data is to generate and submit LAVA job definitions as done by [`kci_test`](https://github.com/kernelci/kernelci-core/blob/main/kci_test).
 
 There are several sections in this file to describe the main following things:
 
@@ -55,7 +55,7 @@ Device types can also have a list of flags, for example:
       - blacklist: {defconfig: ['allnoconfig', 'allmodconfig']}
 ```
 
-This can then be used to filter out some jobs, for example `lava-v2-jobs-from-api.py` will pass the `big_endian` flag when the kernel build was for big-endian.
+This can then be used to filter out some jobs, for example `kci_test` will pass the `big_endian` flag when the kernel build was for big-endian.
 
 Flags currently in use are:
 * `big_endian` to tell whether the device can boot big-endian kernels
@@ -64,7 +64,7 @@ Flags currently in use are:
 
 ## How to add a test plan
 
-Each test plan has a set of template files in the [`templates`](https://github.com/kernelci/kernelci-core/tree/master/templates) directory and an entry in the `test_plans` dictionary.  For example:
+Each test plan has a set of template files in the [`templates`](https://github.com/kernelci/kernelci-core/blob/main/config/lava) directory and an entry in the `test_plans` dictionary.  For example:
 
 ```yaml
   v4l2:
@@ -81,7 +81,7 @@ When generating LAVA test job definitions, the path to the test template file is
 
 The `plan` and `rootfs` values are coming from the test plan definition.  The other values are coming from the device and file system type definitions (`method` is the boot method, `protocol` is how to download the kernel etc...).
 
-So when adding a test plan, typically there will be one template with only the test steps and other templates inheriting it to add configuration specific steps.  For example, still with the [`v4l2` test plan](https://github.com/kernelci/kernelci-core/tree/master/templates/v4l2):
+So when adding a test plan, typically there will be one template with only the test steps and other templates inheriting it to add configuration specific steps.  For example, still with the [`v4l2` test plan](https://github.com/kernelci/kernelci-core/blob/main/config/lava/v4l2-compliance/):
 
 ```bash
 generic-depthcharge-tftp-ramdisk-v4l2-template.jinja2
@@ -105,7 +105,7 @@ It's possible to have several entries with the same `device_type` to define spec
 
 Filters are implemented in `lib.test_config` and all have a `match()` method to determine whether a set of configuration options is compatible with the filter definition.  It will basically return `True` if the test should be run, or `False` otherwise.
 
-Configuration filters use the following parameters as provided by `lava-v2-jobs-from-api.py`:
+Configuration filters use the following parameters as provided by `kci_test`:
 * `arch` is the CPU architecture name
 * `defconfig` is the full defconfig name
 * `kernel` is the full kernel version name
@@ -176,4 +176,4 @@ Then file systems can be defined for each type, with some additional information
     nfs: '{arch}/base/rootfs.tar.xz'
 ```
 
-These file systems both use the same type.  They provide different URLs for different variants (ramdisk and NFS in this case).  The URL names such as `ramdisk` or `nfs` are arbitrary and used by `lava-v2-jobs-from-api.py` to populate LAVA job definitions.  The `{arch}` template value will be replaced by one of the entries in the `arch_map` for the file system type or the regular kernel one.
+These file systems both use the same type.  They provide different URLs for different variants (ramdisk and NFS in this case).  The URL names such as `ramdisk` or `nfs` are arbitrary and used by `kci_test` to populate LAVA job definitions.  The `{arch}` template value will be replaced by one of the entries in the `arch_map` for the file system type or the regular kernel one.
