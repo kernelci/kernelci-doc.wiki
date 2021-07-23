@@ -17,7 +17,6 @@ The hardware for the boot tests is distributed in several labs:
  * [LKFT](https://lkft.validation.linaro.org/)
  * [Pengutronix](https://hekla.openlab.pengutronix.de/)
  * [Theobroma Systems](https://lava.theobroma-systems.com/)
- * [Matt Hart](http://lava.streamtester.net/)
  * Bootlin _(not public)_
 
 ## Links
