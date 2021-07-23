@@ -1,19 +1,19 @@
 # Intro to Test Plans in KernelCI
 
-The test plans are run on LAVA v2 and live in the [kernelci-core](https://github.com/kernelci/kernelci-core) repository.  They are described in the file [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml).
+The test plans are run on LAVA v2 and live in the [kernelci-core](https://github.com/kernelci/kernelci-core) repository.  They are described in the file [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/main/config/core/test-configs.yaml).
 
 ## Creating a test plan
 
 You should always submit your test plans to the repository [kernelci-core](https://github.com/kernelci/kernelci-core), then some maintainer will review and merge them in the production repository after they have been successfully tested in the staging infrastructure.
 
 The test plan should be place under the directory `templates` in a subdirectory with the name of the test plan.
-A easy example to understand how the templates work is [the v4l2 smoke test plan](https://github.com/kernelci/kernelci-core/tree/master/templates/v4l2).
+A easy example to understand how the templates work is [the v4l2 smoke test plan](https://github.com/kernelci/kernelci-core/blob/main/config/lava/v4l2-compliance/).
 
-Please, [read the LAVA v2 documentation](https://validation.linaro.org/static/docs/v2/) if you are not familiar with the YAML specification for LAVA jobs.
+Please, [read the LAVA v2 documentation](https://validation.linaro.org/static/docs/v2/index.html) if you are not familiar with the YAML specification for LAVA jobs.
 
-Once you have added your test plan, you should update the  [`test-configs.yaml` file](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml) accordingly. This file is documented in the page [[Test-configurations]].
+Once you have added your test plan, you should update the  [`test-configs.yaml` file](https://github.com/kernelci/kernelci-core/blob/main/config/core/test-configs.yaml) accordingly. This file is documented in the page [[Test-configurations]].
 
-Then you'll be able to generate and submit LAVA job definitions as done running [`lava-v2-jobs-from-api.py`](https://github.com/kernelci/kernelci-core/blob/master/lava-v2-jobs-from-api.py).
+Then you'll be able to generate and submit LAVA job definitions as done running [`kci_test`](https://github.com/kernelci/kernelci-core/blob/main/kci_test).
 
 ## Current test plans
 
