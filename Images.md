@@ -8,7 +8,7 @@ There are 3 different types of rootfs images that can be used by the boot and te
 
 The Debian rootfs images have several variants using either Stretch or Buster, and with extra test suites installed such as `v4l2-compliance` or `i-g-t`.
 
-All the rootfs images are also described in the [YAML test configuration](https://github.com/kernelci/kernelci-core/blob/master/test-configs.yaml#L21) used by the KernelCI code.
+All the rootfs images are also described in the [YAML test configuration](https://github.com/kernelci/kernelci-core/blob/main/config/core/test-configs.yaml#23) used by the KernelCI code.
 
 They are provided in different formats:
 
