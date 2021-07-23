@@ -23,7 +23,7 @@ The hardware for the boot tests is distributed in several labs:
 * [KernelCI Dashboard - frontend](https://kernelci.org)
 * [KernelCI Dashboard API - backend](https://api.kernelci.org)
 * [KernelCI Storage](https://storage.kernelci.org)
-* [KernelCI Jenkins](https://ci.kernelci.org)
+* [KernelCI Jenkins](https://bot.kernelci.org)
  
 
 For the _staging_ infrastructure:
