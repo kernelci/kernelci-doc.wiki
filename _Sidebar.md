@@ -13,5 +13,3 @@
   * [Build configurations](Build-configurations)
   * [Staging -> Prod Git Workflow](Workflow)
   * [Repository list](Repository-list)
-* Deprecated
-  * [Mongo Database Schema (backend)](Mongo-Database-Schema)
