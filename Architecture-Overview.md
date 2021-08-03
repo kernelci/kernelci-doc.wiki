@@ -1,3 +1,5 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs)**
+***
 The following diagram provides a global overview of the kernelci.org service.
 
 ![KernelCI overview](images/kernel-ci-overview.png)
