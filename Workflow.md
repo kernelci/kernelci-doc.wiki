@@ -1,4 +1,4 @@
-**This page has been moved to [kernelci.org/docs](http://localhost:1313/docs/instances/)**
+**Status: moved to [kernelci.org/docs](http://localhost:1313/docs/instances/)**
 
 The `master` branch in [`kernelci-core`](https://github.com/kernelci/kernelci-core) is used as a development branch.  The code used in production can be found on the `kernelci.org` branch, which gets updated manually typically once a week.  This procedure is described below.
 
