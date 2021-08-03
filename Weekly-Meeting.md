@@ -1,3 +1,8 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs/)**
+
+The **Minutes** section is now deprecated and can be dropped.
+***
+
 KernelCI holds a weekly meeting to discuss maintenance and improvements. The minutes are sent to the [KernelCI mailing list](https://groups.io/g/kernelci), and can be seen by [searching the archives for #minutes](https://groups.io/g/kernelci/search?q=%23minutes&ct=1).
 
 ## Minutes
