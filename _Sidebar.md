@@ -7,6 +7,7 @@
 * [KernelCI Test Plans](KernelCI-Test-Plans)
 * [Weekly Meeting](Weekly-Meeting)
 * [Test configurations](Test-configurations)
+* [Test API](Test-API)
 * Moved to [kernelci.org docs](https://kernelci.org/docs/)
   * [Bisection](Bisection)
   * [Build configurations](Build-configurations)
