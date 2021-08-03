@@ -1,3 +1,6 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs/tests/)**
+***
+
 # Intro to Test Plans in KernelCI
 
 The test plans are run on LAVA v2 and live in the [kernelci-core](https://github.com/kernelci/kernelci-core) repository.  They are described in the file [`test-configs.yaml`](https://github.com/kernelci/kernelci-core/blob/main/config/core/test-configs.yaml).
