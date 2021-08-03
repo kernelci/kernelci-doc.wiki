@@ -5,7 +5,6 @@
 * [rootfs images](Images)
 * [KernelCI Test Plans](KernelCI-Test-Plans)
 * [Weekly Meeting](Weekly-Meeting)
-* [Test configurations](Test-configurations)
 * [Test API](Test-API)
 * Moved to [kernelci.org](https://kernelci.org)
   * [Bisection](Bisection)
@@ -13,3 +12,4 @@
   * [Staging -> Prod Git Workflow](Workflow)
   * [Repository list](Repository-list)
   * [Contributing to KernelCI](Contributing-to-KernelCI)
+  * [Test configurations](Test-configurations)
