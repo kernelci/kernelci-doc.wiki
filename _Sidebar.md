@@ -13,3 +13,4 @@
 * [Mongo Database Schema (backend)](Mongo-Database-Schema)
 * [Weekly Meeting](Weekly-Meeting)
 * [Staging -> Prod Git Workflow](Workflow)
+* [Moved to https://kernelci.org/docs/]
