@@ -1,4 +1,4 @@
-**This page has been moved to [kernelci.org/docs](https://kernelci.org/docs/core/config/#builds-configuration)**
+**Status: moved to [kernelci.org/docs](https://kernelci.org/docs/core/config/#builds-configuration)**
 
 KernelCI job configuration is defined in YAML files for builds and tests.  This page covers the builds, see also the related page about [tests](https://github.com/kernelci/kernelci-doc/wiki/Test-configurations).
 
