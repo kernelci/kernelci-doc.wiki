@@ -5,7 +5,6 @@
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * [rootfs images](Images)
 * [KernelCI Test Plans](KernelCI-Test-Plans)
-* [Repository list](Repository-list)
 * [Mongo Database Schema (backend)](Mongo-Database-Schema)
 * [Weekly Meeting](Weekly-Meeting)
 * [Test configurations](Test-configurations)
@@ -13,3 +12,4 @@
   * [Bisection](Bisection)
   * [Build configurations](Build-configurations)
   * [Staging -> Prod Git Workflow](Workflow)
+  * [Repository list](Repository-list)
