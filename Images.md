@@ -1,3 +1,6 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs)**
+***
+
 # Images used by KernelCI
 
 There are 3 different types of rootfs images that can be used by the boot and test plans, they're based on:
