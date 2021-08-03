@@ -1,3 +1,5 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs)**
+***
 For setting up a local development instance, you'll need to install the following services:
 
 * KernelCI frontend 
