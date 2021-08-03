@@ -1,3 +1,5 @@
+**Status: moving to [kernelci.org/about](https://kernelci.org/about/)**
+***
 You can contribute to KernelCI in different ways:
 
 * Sending pull requests to add features, improve the the documentation, add new test plans, etc. Please read the [repository list](https://github.com/kernelci/kernelci-doc/wiki/Repository-list).
