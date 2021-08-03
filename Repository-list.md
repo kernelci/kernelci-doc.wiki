@@ -1,4 +1,4 @@
-**This page has been moved to [kernelci.org/docs](http://localhost:1313/docs/team/tsc/#software-maintainers)**
+**Status: moved to [kernelci.org/docs](http://localhost:1313/docs/team/tsc/#software-maintainers)**
 
 The KernelCI project has several GitHub repositories and some forks. 
 
