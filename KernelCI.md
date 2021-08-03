@@ -1,3 +1,6 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs)**
+***
+
 ## What is kernelci.org?
 
 [kernelci.org](https://kernelci.org) is a community based, open source distributed test automation system focused on upstream Linux kernel development. KernelCI.org builds many kernel trees automatically, boots them on a wide array of devices and runs test plans for a few subsystems. The results are reported via mailing lists and the web site.
