@@ -1,4 +1,4 @@
-**Status: moving to [kernelci.org/about](https://kernelci.org/about/)**
+**Status: moved to [kernelci.org/about](https://kernelci.org/about/)**
 ***
 You can contribute to KernelCI in different ways:
 
