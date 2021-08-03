@@ -1,3 +1,5 @@
+**This is already covered on [api.kernelci.org](https://api.kernelci.org/)**
+
 The backend creates a `kernel-ci` dabatase. The schema of the database is listed below, the schema has been created with [https://github.com/pajachiet/pymongo-schema](https://github.com/pajachiet/pymongo-schema) following these steps in the system that's serving the backend:
 
 ```
