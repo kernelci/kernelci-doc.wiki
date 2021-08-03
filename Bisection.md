@@ -1,4 +1,4 @@
-**This page has been moved to [kernelci.org/docs](https://kernelci.org/docs/bisection/)**
+**Status: moved to [kernelci.org/docs](https://kernelci.org/docs/bisection/)**
 
 ## Why run automated bisections?
 
