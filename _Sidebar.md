@@ -5,7 +5,6 @@
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * [rootfs images](Images)
 * [KernelCI Test Plans](KernelCI-Test-Plans)
-* [Mongo Database Schema (backend)](Mongo-Database-Schema)
 * [Weekly Meeting](Weekly-Meeting)
 * [Test configurations](Test-configurations)
 * Moved to [kernelci.org docs](https://kernelci.org/docs/)
@@ -13,3 +12,5 @@
   * [Build configurations](Build-configurations)
   * [Staging -> Prod Git Workflow](Workflow)
   * [Repository list](Repository-list)
+* Deprecated
+  * [Mongo Database Schema (backend)](Mongo-Database-Schema)
