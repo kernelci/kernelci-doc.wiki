@@ -1,3 +1,6 @@
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs/)**
+***
+
 # Test results submission via test API
 
 This page describes how to utilise test API to submit test results.
