@@ -1,5 +1,7 @@
 **Status: moved to [kernelci.org/docs](https://kernelci.org/docs/bisection/)**
 
+***
+
 ## Why run automated bisections?
 
 KernelCI periodically monitors a series of kernel trees (mainline, stable, next...), and builds them when it detects some changes in them.  It then runs some tests (boot at least) with the resulting kernel binaries on a variety of platforms.  When a test fails, it compares the results with previous kernel revisions from that same branch on the same platform.  If it was working previously, then KernelCI has detected a new failure and stores it as a _regression_.
