@@ -1,9 +1,7 @@
 * [What's KernelCI?](KernelCI)
-
 * [kernelci.org Architecture Overview](Architecture-Overview)
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * [rootfs images](Images)
-* [Test API](Test-API)
 * Moved to [kernelci.org](https://kernelci.org)
   * [Bisection](Bisection)
   * [Build configurations](Build-configurations)
@@ -11,3 +9,4 @@
   * [Repository list](Repository-list)
   * [Contributing to KernelCI](Contributing-to-KernelCI)
   * [Test configurations](Test-configurations)
+  * [Test API](Test-API)
