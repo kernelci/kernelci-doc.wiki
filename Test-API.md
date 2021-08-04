@@ -1,4 +1,4 @@
-**Status: moving to [kernelci.org/docs](https://kernelci.org/docs/)**
+**Status: moving to [kernelci.org/docs](https://kernelci.org/docs/core/kci_data/)**
 ***
 
 # Test results submission via test API
