@@ -4,7 +4,6 @@
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * [rootfs images](Images)
 * [KernelCI Test Plans](KernelCI-Test-Plans)
-* [Weekly Meeting](Weekly-Meeting)
 * [Test API](Test-API)
 * Moved to [kernelci.org](https://kernelci.org)
   * [Bisection](Bisection)
