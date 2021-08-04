@@ -3,7 +3,6 @@
 * [kernelci.org Architecture Overview](Architecture-Overview)
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * [rootfs images](Images)
-* [KernelCI Test Plans](KernelCI-Test-Plans)
 * [Test API](Test-API)
 * Moved to [kernelci.org](https://kernelci.org)
   * [Bisection](Bisection)
