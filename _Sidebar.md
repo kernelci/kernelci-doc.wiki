@@ -1,5 +1,4 @@
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
-* [rootfs images](Images)
 * Moved to [kernelci.org](https://kernelci.org)
   * [Bisection](Bisection)
   * [Build configurations](Build-configurations)
@@ -10,3 +9,4 @@
   * [Test API](Test-API)
   * [What's KernelCI?](KernelCI)
   * [kernelci.org Architecture Overview](Architecture-Overview)
+  * [rootfs images](Images)
