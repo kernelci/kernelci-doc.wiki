@@ -1,4 +1,3 @@
-* [What's KernelCI?](KernelCI)
 * [kernelci.org Architecture Overview](Architecture-Overview)
 * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * [rootfs images](Images)
@@ -10,3 +9,4 @@
   * [Contributing to KernelCI](Contributing-to-KernelCI)
   * [Test configurations](Test-configurations)
   * [Test API](Test-API)
+  * [What's KernelCI?](KernelCI)
