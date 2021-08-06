@@ -1,4 +1,5 @@
-* [Setting up a local development instance](Setting-up-a-local-development-instance)
+* Needs a rewrite
+  * [Setting up a local development instance](Setting-up-a-local-development-instance)
 * Moved to [kernelci.org](https://kernelci.org)
   * [Bisection](Bisection)
   * [Build configurations](Build-configurations)
