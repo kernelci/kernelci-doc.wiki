@@ -1,4 +1,4 @@
-**Status: moved to [kernelci.org/docs](http://localhost:1313/docs/instances/)**
+**Status: moved to [kernelci.org/docs](https://kernelci.org/docs/)**
 
 ***
 
